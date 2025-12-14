@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css' rel='stylesheet'>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/loading.css">
+    <link rel="stylesheet" href="../assets/css/timer.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <a href="#">
+                    <img src="../assets/img/logo.svg" alt="Logo Studaê" class="logo">
+                </a>
+            </div>
+        </div>
+        <div class="right">
+            <div class="dropdown user-dropdown">
+                <a href="#" id="userMenuBtn" class="icons-header" data-bs-toggle="dropdown">
+                    <div id="userAvatar" class="user-avatar"></div>
+                </a>
+                <div class="dropdown-menu dropdown-menu-end shadow" id="userMenu">
+                    <button class="dropdown-item d-flex align-items-center fw-semibold" id="profileBtn">
+                        <i class="bx bx-user fs-5"></i>
+                        <span>Perfil</span>
+                    </button>
+                    <button class="dropdown-item d-flex align-items-center fw-semibold" id="logoutBtn">
+                        <i class="bx bx-log-out fs-5"></i>
+                        <span>Sair</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="../index.html">
+                        <i class="bx bx-grid-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html">
+                        <i class="bx bx-calendar"></i>
+                        <span>Calendário</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pomodoro.html" class="selected">
+                        <i class="bx bx-timer"></i>
+                        <span>Pomodoro</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="tasks.html">
+                        <i class="bx bx-task"></i>
+                        <span>Tarefas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="goals.html">
+                        <i class="bx bx-target-lock"></i>
+                        <span>Metas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="achievements.html">
+                        <i class="bx bx-trophy"></i>
+                        <span>Conquistas</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+<main id="main">
+    <!-- Header with title and button -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-dark mb-0">Pomodoro</h2>
+    </div>
+
+    <div class="pomodoro-layout">
+        <!-- coluna principal: timer -->
+        <div class="pomodoro-main">
+            <div class="timer-box">
+                <!-- Timer circular -->
+                <div class="timer-ring">
+                    <svg viewBox="0 0 220 220" aria-hidden="true">
+                        <circle class="ring-bg" cx="110" cy="110" r="100"></circle>
+                        <circle id="ring-progress" class="ring-progress" cx="110" cy="110" r="100"></circle>
+                    </svg>
+
+                    <div class="timer-text">
+                        <span id="modo">EM FOCO</span>
+                        <span id="time">00:00:00</span>
+                    </div>
+                </div>
+
+                <!-- Player controls -->
+                <div class="controls">
+                    <div class="backward">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            style="width: 43px;transform: scaleX(-1);">
+                            <g>
+                                <path fill="#1e1e1e"
+                                    d="M16.379 6.207C15.189 5.255 13.743 4.5 12 4.5a7.5 7.5 0 1 0 7.065 10.026c.185-.52.71-.87 1.25-.755l.978.208c.54.114.89.647.725 1.174C20.678 19.411 16.702 22.5 12 22.5 6.201 22.5 1.5 17.799 1.5 12S6.201 1.5 12 1.5c2.783 0 4.952 1.268 6.511 2.575l1.782-1.782A1 1 0 0 1 22 3v5.5a1 1 0 0 1-1 1h-5.5a1 1 0 0 1-.707-1.707z"
+                                    opacity="1" data-original="#1e1e1e"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="play-pause">
+                        <svg class="pause-button" style="display: none" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 48 48">
+                            <g>
+                                <path
+                                    d="M24 2C11.85 2 2 11.85 2 24s9.85 22 22 22 22-9.85 22-22S36.15 2 24 2zm-1.667 30c0 1.103-.897 2-2 2H17c-1.103 0-2-.897-2-2V16c0-1.103.897-2 2-2h3.333c1.103 0 2 .897 2 2zM33 32c0 1.103-.897 2-2 2h-3.333c-1.103 0-2-.897-2-2V16c0-1.103.897-2 2-2H31c1.103 0 2 .897 2 2z">
+                                </path>
+                            </g>
+                        </svg>
+                        <svg class="play-button" style="display: block" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 48 48">
+                            <g>
+                                <path
+                                    d="M24 2C11.85 2 2 11.85 2 24s9.85 22 22 22 22-9.85 22-22S36.15 2 24 2zm10.366 24.83-13.465 7.774c-.512.295-1.073.443-1.634.443s-1.122-.148-1.634-.443a3.234 3.234 0 0 1-1.634-2.83V16.226c0-1.181.611-2.239 1.634-2.83s2.244-.591 3.267 0l13.465 7.774c1.023.591 1.634 1.648 1.634 2.83s-.611 2.239-1.634 2.83z">
+                                </path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="forward" style="display: flex;justify-content: center;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+                            <g>
+                                <path
+                                    d="M8.117 45.68a3.003 3.003 0 0 1-4.863-2.354V5.345A3 3 0 0 1 8.116 2.99l24.017 18.986a3.003 3.003 0 0 1 0 4.71zM42.273 46.347h-3.001a3.001 3.001 0 0 1-3.002-3.001V5.326a3.001 3.001 0 0 1 3.002-3.001h3.001a3.001 3.001 0 0 1 3.002 3.002v38.019a3.001 3.001 0 0 1-3.002 3.001z">
+                                </path>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Mode selector -->
+                <div class="modes">
+                    <button class="mode-btn" id="mode-focus" data-target="focus-min" aria-pressed="true">
+                        <span>Em foco</span>
+                        <strong class="min-label" data-for="focus-min">25</strong>
+                        <span class="min-suf">min</span>
+                    </button>
+
+                    <button class="mode-btn" id="mode-short" data-target="short-min" aria-pressed="false">
+                        <span>Pausa curta</span>
+                        <strong class="min-label" data-for="short-min">5</strong>
+                        <span class="min-suf">min</span>
+                    </button>
+
+                    <button class="mode-btn" id="mode-long" data-target="long-min" aria-pressed="false">
+                        <span>Pausa longa</span>
+                        <strong class="min-label" data-for="long-min">30</strong>
+                        <span class="min-suf">min</span>
+                    </button>
+
+                    <button id="open-config" class="mode-config" aria-label="Configurar tempos">
+                        <i class='bx bx-pencil' style="font-size: 15px;"></i> Editar
+                    </button>
+
+                    <input id="focus-min" type="number" value="25" hidden>
+                    <input id="short-min" type="number" value="5" hidden>
+                    <input id="long-min" type="number" value="30" hidden>
+                </div>
+
+                <div id="log-panel" class="log-panel" aria-live="polite" style="display: none;">
+                    <ul id="log-list" class="log-list"></ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- coluna lateral: tarefas + metas -->
+        <aside class="pomodoro-side">
+            <div class="widget-wrapper" third>
+                <!-- Tarefas -->
+            <div class="widget">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="widget-title mb-0">Tarefas</div>
+                    <button id="btnToggleCompleted" type="button" class="btn-icon-completed" title="Ver concluídas">
+                        <i class='bx bx-check-circle'></i>
+                    </button>
+                </div>
+                <div id="mini-task-wrapper" class="mini-task-wrapper">
+                    <!-- preenchido via JS -->
+                </div>
+            </div>
+
+                <!-- Metas -->
+                <div class="widget">
+                    <div class="widget-title">Metas</div>
+                    <div id="mini-goal-wrapper" class="mini-goal-wrapper">
+                        <!-- preenchido via JS -->
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+</main>
+
+
+    <!-- Modal de confirmação -->
+    <div id="confirm-modal" class="modalP" hidden>
+        <div class="modalP-card">
+            <h3>Confirmação</h3>
+            <p id="confirm-text">Tem certeza?</p>
+            <div class="modalP-actions">
+                <button id="confirm-no">Cancelar</button>
+                <button id="confirm-yes">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de configuração -->
+    <div id="config-modal" class="modalP" hidden>
+        <div class="modalP-card">
+            <h3>Configurar tempos</h3>
+
+            <label>Em foco (min):
+                <input id="cfg-focus-min" type="number" min="1" step="1" value="25">
+            </label>
+
+            <label>Pausa curta (min):
+                <input id="cfg-short-min" type="number" min="1" step="1" value="5">
+            </label>
+
+            <label>Pausa longa (min):
+                <input id="cfg-long-min" type="number" min="1" step="1" value="30">
+            </label>
+
+            <div class="modalP-actions">
+                <button id="cfg-cancel">Cancelar</button>
+                <button id="cfg-save">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile modal -->
+    <div class="modal fade" id="profileModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Perfil</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Avatar -->
+                    <div class="d-flex flex-column align-items-center mb-2">
+                        <div id="profileAvatar" class="profile-avatar"></div>
+                        <!-- Photo action button -->
+                        <div id="photoActions" class="mt-2 text-center"></div>
+                        <!-- File input (hidden) -->
+                        <input type="file" id="profilePhotoInput" accept="image/*" hidden />
+                    </div>
+                    <!-- Fields -->
+                    <form id="profileForm">
+                        <label class="form-label mt-2">Nome completo</label>
+                        <input type="text" id="profileName" class="form-control" required>
+                        <label class="form-label mt-3">Nome de usuário</label>
+                        <input type="text" id="profileUsername" class="form-control" required>
+                        <label class="form-label mt-3">E-mail</label>
+                        <input type="email" id="profileEmail" class="form-control" required>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button id="saveProfileBtn" class="btn btn-primary">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Toast container (bottom-right corner) -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script type="module" src="../assets/js/script.js"></script>
+    <script src="../assets/js/timer.js"></script>
+    <script type="module" src="../assets/js/goalProgress.js"></script>
+    <script type="module" src="../assets/js/toast.js"></script>
+    <script type="module" src="../assets/js/achievements.js"></script>
+</body>
+
+</html>

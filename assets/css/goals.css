@@ -1,0 +1,41 @@
+/* Cards */
+.card {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    transform-origin: center;
+}
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+.title-ellipsis {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: calc(100% - 70px);
+}
+
+/* Container for select + label to control height and animation */
+.select-wrapper {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.4s ease, transform 0.4s ease;
+  transform: translateY(-10px);
+}
+
+/* Class that shows select + label */
+.select-wrapper.show {
+  max-height: 150px; /* sufficient height for label + select */
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Normal label and select */
+.select-wrapper label,
+.select-wrapper select {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+}

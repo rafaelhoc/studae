@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarefas</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/loading.css">
+    <link rel="stylesheet" href="../assets/css/tasks.css">
+</head>
+
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <a href="#">
+                    <img src="../assets/img/logo.svg" alt="Logo Studaê" class="logo">
+                </a>
+            </div>
+        </div>
+        <div class="right">
+            <div class="dropdown user-dropdown">
+                <a href="#" id="userMenuBtn" class="icons-header" data-bs-toggle="dropdown">
+                    <div id="userAvatar" class="user-avatar"></div>
+                </a>
+                <div class="dropdown-menu dropdown-menu-end shadow" id="userMenu">
+                    <button class="dropdown-item d-flex align-items-center fw-semibold" id="profileBtn">
+                        <i class="bx bx-user fs-5"></i>
+                        <span>Perfil</span>
+                    </button>
+                    <button class="dropdown-item d-flex align-items-center fw-semibold" id="logoutBtn">
+                        <i class="bx bx-log-out fs-5"></i>
+                        <span>Sair</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="../index.html">
+                        <i class="bx bx-grid-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html">
+                        <i class="bx bx-calendar"></i>
+                        <span>Calendário</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pomodoro.html">
+                        <i class="bx bx-timer"></i>
+                        <span>Pomodoro</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="tasks.html" class="selected">
+                        <i class="bx bx-task"></i>
+                        <span>Tarefas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="goals.html">
+                        <i class="bx bx-target-lock"></i>
+                        <span>Metas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="achievements.html">
+                        <i class="bx bx-trophy"></i>
+                        <span>Conquistas</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="main">
+        <!-- Header with title and button -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold text-dark mb-0">Tarefas</h2>
+            <button type="button" id="newTaskBtn"
+                class="btn btn-primary d-flex align-items-center justify-content-center gap-1" data-bs-toggle="modal"
+                data-bs-target="#taskModal">
+                <i class="bx bx-plus fs-5"></i>
+                Nova Tarefa
+            </button>
+        </div>
+
+        <!-- New Task/Edit Task Modal -->
+        <div class="modal fade" id="taskModal" tabindex="-1" aria-labelledby="taskModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-bold" id="taskModalLabel">Nova Tarefa</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="taskForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Nome da Tarefa</label>
+                                    <input type="text" id="name" class="form-control"
+                                        placeholder="Ex: Estudar Matemática" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="description" class="form-label">Descrição</label>
+                                    <input type="text" id="description" class="form-control"
+                                        placeholder="Ex: Resolver exercícios do ENEM" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="duration" class="form-label">Duração (min)</label>
+                                    <input type="number" id="duration" class="form-control" placeholder="Ex: 60"
+                                        required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="priority" class="form-label">Prioridade</label>
+                                    <select id="priority" class="form-select" required>
+                                        <option value="" disabled selected>Selecionar</option>
+                                        <option value="low">Baixa</option>
+                                        <option value="medium">Média</option>
+                                        <option value="high">Alta</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="deadline" class="form-label">Prazo</label>
+                                    <input type="date" id="deadline" class="form-control" required>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" form="taskForm" class="btn btn-primary">Salvar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs + Select -->
+        <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+            <ul class="nav nav-tabs" id="taskTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pending-tab" data-bs-toggle="tab" data-bs-target="#pending"
+                        type="button" role="tab">Pendentes</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="completed-tab" data-bs-toggle="tab" data-bs-target="#completed"
+                        type="button" role="tab">Concluídas</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button"
+                        role="tab">Todas</button>
+                </li>
+            </ul>
+
+            <!-- Sorting select -->
+            <div class="order-by d-flex align-items-center gap-2">
+                <label for="orderBy" class="form-label mb-0">Ordenar por:</label>
+                <select id="orderBy" class="form-select w-auto">
+                    <option value="deadline" selected>Prazo</option>
+                    <option value="priority">Prioridade</option>
+                    <option value="creationDate">Data de Criação</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Tab content -->
+        <div class="tab-content" id="taskTabsContent">
+            <div class="tab-pane fade show active" id="pending" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="currentTasks"></div>
+            </div>
+            <div class="tab-pane fade" id="completed" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="completedTasks"></div>
+            </div>
+            <div class="tab-pane fade" id="all" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="allTasks"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal fade" id="confirmDeleteModal" tabindex="-1" aria-labelledby="confirmDeleteLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="confirmDeleteLabel">Confirmar Exclusão</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    Tem certeza que deseja excluir esta tarefa?
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Excluir</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Task Details Modal -->
+    <div class="modal fade" id="detailsTaskModal" tabindex="-1" aria-labelledby="detailsTaskLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="detailsTaskLabel">Detalhes da Tarefa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Nome:</strong> <span id="detailsName"></span></p>
+                    <p><strong>Descrição:</strong> <span id="detailsDescription"></span></p>
+                    <p><strong>Duração:</strong> <span id="detailsDuration"></span> minutos</p>
+                    <p><strong>Prioridade:</strong> <span id="detailsPriority"></span></p>
+                    <p><strong>Prazo:</strong> <span id="detailsDeadline"></span></p>
+                    <p><strong>Data de Criação:</strong> <span id="detailsCreation"></span></p>
+                    <p><strong>Status:</strong> <span id="detailsStatus"></span></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile modal -->
+    <div class="modal fade" id="profileModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Perfil</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Avatar -->
+                    <div class="d-flex flex-column align-items-center mb-2">
+                        <div id="profileAvatar" class="profile-avatar"></div>
+                        <!-- Photo action button -->
+                        <div id="photoActions" class="mt-2 text-center"></div>
+                        <!-- File input (hidden) -->
+                        <input type="file" id="profilePhotoInput" accept="image/*" hidden />
+                    </div>
+                    <!-- Fields -->
+                    <form id="profileForm">
+                        <label class="form-label mt-2">Nome completo</label>
+                        <input type="text" id="profileName" class="form-control" required>
+                        <label class="form-label mt-3">Nome de usuário</label>
+                        <input type="text" id="profileUsername" class="form-control" required>
+                        <label class="form-label mt-3">E-mail</label>
+                        <input type="email" id="profileEmail" class="form-control" required>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button id="saveProfileBtn" class="btn btn-primary">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Toast container (bottom-right corner) -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script type="module" src="../assets/js/script.js"></script>
+    <script type="module" src="../assets/js/goalProgress.js"></script>
+    <script type="module" src="../assets/js/tasks.js"></script>
+    <script type="module" src="../assets/js/toast.js"></script>
+    <script type="module" src="../assets/js/achievements.js"></script>
+</body>
+
+</html>

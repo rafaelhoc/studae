@@ -1,0 +1,46 @@
+/* Login and register screens */
+.auth-bg {
+    background-color: #f9f9f9 !important;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.auth-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+.auth-card {
+    background: white;
+    border-radius: 0.8rem;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+}
+.auth-logo {
+    width: 120px;
+}
+.is-invalid {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+
+/* Toggle de senha - cadastro e login */
+#togglePassword,
+#toggleConfirmPassword {
+    position: absolute;
+    right: 12px;
+    top: 41px; /* ajusta se necessário */
+    font-size: 22px;
+    cursor: pointer;
+    color: #6c757d;
+}
+
+/* Remove o botão padrão de mostrar/ocultar senha do Microsoft Edge */
+input::-ms-reveal,
+input::-ms-clear {
+    display: none !important;
+    width: 0;
+    height: 0;
+}

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css' rel='stylesheet'>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/loading.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+
+    <!-- NPM CHARTS.JS -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/cal-heatmap/3.3.10/cal-heatmap.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.6/d3.min.js"></script>
+    <script src="//cdn.jsdelivr.net/cal-heatmap/3.3.10/cal-heatmap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <a href="#">
+                    <img src="assets/img/logo.svg" alt="Logo Studaê" class="logo">
+                </a>
+            </div>
+        </div>
+        <div class="right">
+            <div class="dropdown user-dropdown">
+                <a href="#" id="userMenuBtn" class="icons-header" data-bs-toggle="dropdown">
+                    <div id="userAvatar" class="user-avatar"></div>
+                </a>
+                <div class="dropdown-menu dropdown-menu-end shadow" id="userMenu">
+                    <button class="dropdown-item d-flex align-items-center fw-semibold" id="profileBtn">
+                        <i class="bx bx-user fs-5"></i>
+                        <span>Perfil</span>
+                    </button>
+                    <button class="dropdown-item d-flex align-items-center fw-semibold" id="logoutBtn">
+                        <i class="bx bx-log-out fs-5"></i>
+                        <span>Sair</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="index.html" class="selected">
+                        <i class="bx bx-grid-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/calendar.html">
+                        <i class="bx bx-calendar"></i>
+                        <span>Calendário</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/pomodoro.html">
+                        <i class="bx bx-timer"></i>
+                        <span>Pomodoro</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/tasks.html">
+                        <i class="bx bx-task"></i>
+                        <span>Tarefas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/goals.html">
+                        <i class="bx bx-target-lock"></i>
+                        <span>Metas</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/achievements.html">
+                        <i class="bx bx-trophy"></i>
+                        <span>Conquistas</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="main">
+        <!-- Header with title and button -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold text-dark mb-0">Dashboard</h2>
+        </div>
+
+        <div class="btnWrapper">
+            <button class="changeTime" id="changeTimeDay" onclick="callSetDash(this, 'day')" active>Hoje</button>
+            <button class="changeTime" id="changeTimeWeek" onclick="callSetDash(this, 'week')">Semana</button>
+            <button class="changeTime" id="changeTimeMonth" onclick="callSetDash(this, 'month')">Mês</button>
+        </div>
+
+        <div class="widget-wrapper" first>
+            <!-- DADOS GERAIS FOCO -->
+            <div class="widget widget-geral shadow-sm">
+                <span class="widget-title">Foco</span>
+                <div class="stats-main">
+                    <span class="stats-value" id="focus-hours-main">0 h</span>
+                    <small class="stats-label" id="focus-hours-compare"></small>
+                </div>
+            </div>
+
+            <div class="widget widget-geral shadow-sm">
+                <span class="widget-title">Pomodoros</span>
+                <div class="stats-main">
+                    <span class="stats-value" id="total-pomodoros"></span>
+                    <small class="stats-label" id="total-pomodoros-compare"></small>
+                </div>
+            </div>
+
+            <div class="widget widget-geral shadow-sm">
+                <span class="widget-title">Sequência</span>
+                <div class="stats-main" streak>
+                    <span class="stats-value" id="streak-days"></span>
+                    <!-- <small class="stats-label" id="streak-max"></small> -->
+                </div>
+            </div>
+
+
+            <div class="widget widget-geral shadow-sm">
+                <span class="widget-title">Descansos</span>
+                <div class="stats-main">
+                    <span class="stats-value" id="pause-hours"></span>
+                    <small class="stats-label" id="pause-hours-compare"></small>
+                </div>
+            </div>
+
+
+            <div class="widget widget-geral shadow-sm">
+                <span class="widget-title">Total</span>
+                <div class="stats-main">
+                    <span class="stats-value" id="total-hours">0 h</span>
+                    <small class="stats-label" id="total-hours-compare"></small>
+                </div>
+            </div>
+            <!-- FIM DADOS GERAIS FOCO -->
+        </div>
+
+        <div class="widget-wrapper" second>
+            <!-- HEATMAP -->
+            <div class="widget widget-heatmap shadow-sm">
+                <div class="widget-title" style="position: absolute;">Frequência</div>
+                <div class="widget-title" style="margin-bottom: 10px; visibility: hidden;">Frequência</div>
+                <div id="focus-heatmap"></div>
+            </div>
+            <!-- FIM HEATMAP -->
+
+
+            <!-- GRÁFICO DE LINHA -->
+            <div class="widget widget-chart shadow-sm">
+                <div class="widget-title" style="margin-bottom: 10px;">Tempo em foco</div>
+                <canvas id="focus-line-chart"></canvas>
+                <p id="focus-line-chart-empty" class="chart-empty">Nenhum dado de foco neste período.</p>
+            </div>
+            <!-- FIM DO GRAFICO DE LINHA -->
+        </div>
+
+        <div class="widget-wrapper" third>
+            <!-- TAREFAS -->
+            <div class="widget shadow-sm">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="widget-title mb-0">Tarefas</div>
+                    <button id="btnToggleCompleted" type="button" class="btn-icon-completed" title="Ver concluídas">
+                        <i class='bx bx-check-circle'></i>
+                    </button>
+                </div>
+                <div class="mini-task-wrapper" id="mini-task-wrapper">
+                    <!-- tasks via JS -->
+                </div>
+            </div>
+            <!-- FIM TAREFAS -->
+
+            <!-- METAS -->
+            <div class="widget shadow-sm">
+                <div class="widget-title" style="margin-bottom: 10px;">Metas</div>
+                <div class="mini-goal-wrapper" id="mini-goal-wrapper">
+                    <!-- goals via JS -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile modal -->
+    <div class="modal fade" id="profileModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Perfil</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Avatar -->
+                    <div class="d-flex flex-column align-items-center mb-2">
+                        <div id="profileAvatar" class="profile-avatar"></div>
+                        <!-- Photo action button -->
+                        <div id="photoActions" class="mt-2 text-center"></div>
+                        <!-- File input (hidden) -->
+                        <input type="file" id="profilePhotoInput" accept="image/*" hidden />
+                    </div>
+                    <!-- Fields -->
+                    <form id="profileForm">
+                        <label class="form-label mt-2">Nome completo</label>
+                        <input type="text" id="profileName" class="form-control" required>
+                        <label class="form-label mt-3">Nome de usuário</label>
+                        <input type="text" id="profileUsername" class="form-control" required>
+                        <label class="form-label mt-3">E-mail</label>
+                        <input type="email" id="profileEmail" class="form-control" required>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button id="saveProfileBtn" class="btn btn-primary">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Toast container (bottom-right corner) -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script type="module" src="assets/js/script.js"></script>
+    <script src="assets/js/dash.js"></script>
+    <script type="module" src="assets/js/goalProgress.js"></script>
+    <script type="module" src="assets/js/toast.js"></script>
+    <script type="module" src="assets/js/achievements.js"></script>
+</body>
+
+</html>

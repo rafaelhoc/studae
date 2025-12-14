@@ -1,0 +1,52 @@
+/* Default layout (large screens) */
+.fc-header-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+
+.fc .fc-daygrid,
+.fc .fc-timegrid {
+  background-color: #ffffff !important;
+}
+
+.fc-day-today {
+  background: #cbe0ff !important;
+  border: none !important;
+}
+
+/* Layout on smaller screens */
+@media (max-width: 768px) {
+  .fc-header-toolbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  /* Navigation buttons (prev, next, today) at the top */
+  .fc-toolbar-chunk:nth-child(1) {
+    order: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Title (month and year) in the middle */
+  .fc-toolbar-chunk:nth-child(2) {
+    order: 2;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+  }
+
+  /* View buttons (month, week, day) at the bottom */
+  .fc-toolbar-chunk:nth-child(3) {
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}

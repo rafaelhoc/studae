@@ -1,0 +1,162 @@
+        #profileSummarySection .user-avatar {
+            width: 48px;
+            height: 48px;
+            font-size: 1rem;
+            flex-shrink: 0; 
+            min-width: 48px;
+            min-height: 48px;
+        }
+        #profileSummarySection .profile-header {
+            align-items: center;
+        }
+
+        @media (max-width: 340px) {
+            #profileSummarySection .profile-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: .5rem;
+            }
+
+            #profileSummarySection .profile-header .text-end {
+                text-align: left !important;
+                margin-left: 0 !important;
+                margin-top: .25rem;
+                width: 100%;
+            }
+        }
+        .modal-achieve {
+            width: 100%;
+            max-width: 320px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px -5px #00000020;
+            position: relative;
+            margin: 0 auto;
+        }
+        #achievementModal .modal-dialog {
+            max-width: 340px;
+            margin: 1.75rem auto;
+        }
+        .header-achieve {
+            width: 100%;
+            height: 80px;
+            border-radius: 10px 10px 0px 0px;
+        }
+        .body-achieve {
+            padding: 10px 20px;
+        }
+        .svg-achieve {
+            width: 100px;
+            height: 100px;
+            margin-top: 10px;            
+        }
+
+        .achievements-grid {
+            margin-left: 0;
+            margin-right: 0;
+        }
+
+        .achievement-col {
+            padding-left: .5rem;
+            padding-right: .5rem;
+            margin-bottom: .5rem;
+        }
+
+        @media (max-width: 576px) {
+            .achievement-col {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        .achievement-card.locked {
+            filter: grayscale(1);
+            opacity: 0.7;
+            cursor: default;
+        }
+
+        .achievement-card {
+            width: 100%;
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0px 0px 8px -4px #00000020;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .achievement-card.locked {
+            filter: grayscale(1);
+            opacity: 0.7;
+        }
+        
+        .header-achieve.locked {
+            display: none !important;
+        }
+
+        .achievement-card .header-achieve {
+            height: 100%;
+            border-radius: 0px 0px 0px 10px;
+            width: fit-content;
+            display: flex;
+            justify-content: center;
+            padding-left: 8px;
+            align-items: center;
+        }
+        .title-achieve.d-flex.justify-content-between.align-items-center {
+            gap: 8px;
+        }
+        .title-achieve .tags-achieve {
+            margin-left: auto;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-start;
+        }
+
+        .tags-achieve div {
+            font-size: 0.6rem;
+            padding: 2px 6px;
+        }
+
+        .achievement-card .svg-achieve {
+            width: 40px;
+            height: 40px;
+            margin-top: 0;
+        }
+
+        .achievement-card .body-achieve {
+            padding: 6px 8px;
+            width: 100%;
+        }
+        .modal-dialog-centered {
+            justify-content: center;
+        }
+
+        .achievement-card .title-achieve span {
+            font-size: 0.7rem;
+        }
+
+        .achievement-card .title-achieve span {
+            font-size: 0.7rem;
+        }
+
+        .achievement-card .progress-achieve span {
+            font-size: 0.6rem;
+        }
+
+        .tags-achieve div {
+            font-size: 0.6rem;
+            padding: 2px 6px;
+        }
+
+        .achievement-card .description-achieve span {
+            font-size: 0.65rem;
+        }
+
+        .achievement-card .description-achieve span.text-muted {
+            display: -webkit-box;
+            -webkit-line-clamp: 1;         
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: normal;
+        }

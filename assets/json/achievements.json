@@ -1,0 +1,3286 @@
+{
+  "achievements": [
+    {
+      "id": 1,
+      "name": "Primeiro Passo do Foco",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "common",
+      "points": 10,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Seu primeiro ciclo de foco concluído!",
+        "long": "Você iniciou sua jornada de produtividade concluindo seu primeiro pomodoro. Que seja o primeiro de muitos."
+      }
+    },
+    {
+      "id": 2,
+      "name": "Iniciante do Pomodoro",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "common",
+      "points": 10,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "Você completou 5 pomodoros.",
+        "long": "Cinco ciclos concluídos mostram que você está começando a levar o foco a sério. Continue construindo essa base."
+      }
+    },
+    {
+      "id": 3,
+      "name": "Aprendiz do Foco",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "common",
+      "points": 10,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "Você completou 10 pomodoros.",
+        "long": "Dez pomodoros já mostram que você está aprendendo a dominar seu tempo e atenção."
+      }
+    },
+    {
+      "id": 4,
+      "name": "Operário do Tempo",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 pomodoros concluídos.",
+        "long": "Você já colocou muitas horas de trabalho focado. A engrenagem do hábito está girando."
+      }
+    },
+    {
+      "id": 5,
+      "name": "Trabalhador Dedicado",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 pomodoros concluídos.",
+        "long": "Trinta ciclos de foco não acontecem por acaso. Sua dedicação está ficando clara até para você."
+      }
+    },
+    {
+      "id": 6,
+      "name": "Devoto do Foco",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 pomodoros concluídos.",
+        "long": "Você demonstra um compromisso real com o foco e com seus objetivos. Isso já é disciplina de verdade."
+      }
+    },
+    {
+      "id": 7,
+      "name": "Estudante Imparável",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 pomodoros concluídos.",
+        "long": "Você não está apenas estudando, está construindo uma rotina que poucas pessoas conseguem sustentar."
+      }
+    },
+    {
+      "id": 8,
+      "name": "Veterano do Pomodoro",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 pomodoros concluídos.",
+        "long": "Você já viu muitos ciclos começarem e terminarem. Experiência de foco é algo que você tem de sobra."
+      }
+    },
+    {
+      "id": 9,
+      "name": "Mestre dos Pomodoros",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "pomodoro_crown",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 pomodoros concluídos.",
+        "long": "Você dominou a técnica do pomodoro e transformou foco em um hábito forte na sua rotina."
+      }
+    },
+    {
+      "id": 10,
+      "name": "Lenda do Tempo",
+      "type": "progression",
+      "category": "pomodoro_count",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "pomodoro_legend",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 200
+      },
+      "descriptions": {
+        "short": "200 pomodoros concluídos.",
+        "long": "Poucas pessoas chegam aqui. Seu nível de consistência com o foco é digno de lenda."
+      }
+    },
+
+    {
+      "id": 11,
+      "name": "Primeira Hora de Glória",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "common",
+      "points": 10,
+      "icon": "clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "1 hora total de foco.",
+        "long": "Você transformou minutos em uma hora inteira de estudo focado. Um começo excelente para qualquer objetivo."
+      }
+    },
+    {
+      "id": 12,
+      "name": "Aquecendo Motores",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "common",
+      "points": 10,
+      "icon": "clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 horas totais de foco.",
+        "long": "Três horas de foco já mostram compromisso. Os motores da produtividade estão oficialmente ligados."
+      }
+    },
+    {
+      "id": 13,
+      "name": "Foguete em Ascensão",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "common",
+      "points": 10,
+      "icon": "rocket_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 horas totais de foco.",
+        "long": "Você está acumulando horas como um foguete acumulando velocidade rumo aos seus objetivos."
+      }
+    },
+    {
+      "id": 14,
+      "name": "Disciplina em Ação",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "clock_check",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 horas totais de foco.",
+        "long": "Dez horas é o tipo de acúmulo que começa a mudar resultados de verdade na sua vida."
+      }
+    },
+    {
+      "id": 15,
+      "name": "Piloto do Foco",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "pilot_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 15
+      },
+      "descriptions": {
+        "short": "15 horas totais de foco.",
+        "long": "Você já consegue pilotar sessões de foco com muito mais segurança e confiança."
+      }
+    },
+    {
+      "id": 16,
+      "name": "Maratonista Mental",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "brain_run",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 horas totais de foco.",
+        "long": "Sua mente já corre maratonas de concentração. Pouca gente chega nesse nível de dedicação."
+      }
+    },
+    {
+      "id": 17,
+      "name": "Guardião das Horas",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "shield_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 horas totais de foco.",
+        "long": "Você protegeu muitas horas do seu dia contra distrações. Seu tempo está sendo bem usado."
+      }
+    },
+    {
+      "id": 18,
+      "name": "Especialista em Foco",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "focus_star",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 horas totais de foco.",
+        "long": "Você adquiriu experiência real em estudar com consistência. Foco já virou uma habilidade avançada."
+      }
+    },
+    {
+      "id": 19,
+      "name": "Arquimago do Tempo",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "wizard_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 horas totais de foco.",
+        "long": "Você manipula seu tempo com maestria, como um mago domina seus feitiços mais poderosos."
+      }
+    },
+    {
+      "id": 20,
+      "name": "Imortal do Foco",
+      "type": "progression",
+      "category": "pomodoro_hours",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "infinite_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 horas totais de foco.",
+        "long": "Cem horas de foco te colocam em outro patamar. Esse é um compromisso de longo prazo com seus objetivos."
+      }
+    },
+
+    {
+      "id": 21,
+      "name": "Mini Rotina",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "common",
+      "points": 10,
+      "icon": "calendar_small",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 2
+      },
+      "descriptions": {
+        "short": "2 dias seguidos de estudo.",
+        "long": "Você voltou no dia seguinte, e isso é o começo de qualquer rotina forte."
+      }
+    },
+    {
+      "id": 22,
+      "name": "Começando o Hábito",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "common",
+      "points": 10,
+      "icon": "calendar_check",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 dias seguidos de estudo.",
+        "long": "Três dias em sequência já mostram que você está disposto a insistir no hábito."
+      }
+    },
+    {
+      "id": 23,
+      "name": "Primeira Sequência Real",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "common",
+      "points": 10,
+      "icon": "calendar_fire",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 dias seguidos de estudo.",
+        "long": "Cinco dias sem quebrar a corrente. Você está construindo algo que muita gente não consegue."
+      }
+    },
+    {
+      "id": 24,
+      "name": "Semana Blindada",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "calendar_week_shield",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 7
+      },
+      "descriptions": {
+        "short": "7 dias seguidos de estudo.",
+        "long": "Você passou uma semana inteira mostrando para si mesmo que consegue aparecer todos os dias."
+      }
+    },
+    {
+      "id": 25,
+      "name": "Semana e Meia de Dedicação",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "calendar_10",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 dias seguidos de estudo.",
+        "long": "Dez dias consecutivos provam que compromisso não é só discurso. Você está vivendo isso na prática."
+      }
+    },
+    {
+      "id": 26,
+      "name": "Constância Crescente",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "calendar_arrow_up",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 15
+      },
+      "descriptions": {
+        "short": "15 dias seguidos de estudo.",
+        "long": "Você está há mais de duas semanas sem abandonar a rotina. Constância é o que gera resultado."
+      }
+    },
+    {
+      "id": 27,
+      "name": "Hábito Sólido",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "calendar_strong",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 dias seguidos de estudo.",
+        "long": "Seu cérebro já entendeu: estudar faz parte do seu dia. O hábito está sólido."
+      }
+    },
+    {
+      "id": 28,
+      "name": "Mês Consistente",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "calendar_month",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 dias seguidos de estudo.",
+        "long": "Um mês inteiro sem quebrar a corrente. Esse é o tipo de disciplina que muda sua história."
+      }
+    },
+    {
+      "id": 29,
+      "name": "O Incansável",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "calendar_flame",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 dias seguidos de estudo.",
+        "long": "Você continua aparecendo, dia após dia. Sua consistência já é quase sobrenatural."
+      }
+    },
+    {
+      "id": 30,
+      "name": "O Inquebrável",
+      "type": "streak",
+      "category": "streak_days",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "calendar_armor",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 dias seguidos de estudo.",
+        "long": "Cem dias seguidos é algo que quase ninguém alcança. Você se tornou oficialmente inquebrável."
+      }
+    },
+
+    {
+      "id": 31,
+      "name": "Primeiro Rascunho",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_add",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Você criou sua primeira tarefa.",
+        "long": "Toda grande mudança começa com um plano. Sua primeira tarefa é o esboço de uma nova rotina."
+      }
+    },
+    {
+      "id": 32,
+      "name": "Organizador Iniciante",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_list",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 tarefas criadas.",
+        "long": "Você começou a tirar da cabeça e colocar no papel. Organização está entrando na sua vida."
+      }
+    },
+    {
+      "id": 33,
+      "name": "Criador Habitual",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_pencil",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 tarefas criadas.",
+        "long": "Você está acostumando a planejar seu dia. Listas viraram parte do seu processo."
+      }
+    },
+    {
+      "id": 34,
+      "name": "Engenheiro de Listas",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "task_gear",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 tarefas criadas.",
+        "long": "Você projeta seus dias com cuidado, como um engenheiro projetando estruturas importantes."
+      }
+    },
+    {
+      "id": 35,
+      "name": "Produtor de Planos",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "task_stack",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 tarefas criadas.",
+        "long": "Sua vida está cheia de planos claros. Você sabe o que precisa ser feito."
+      }
+    },
+    {
+      "id": 36,
+      "name": "Arquivista da Produtividade",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "task_archive",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 tarefas criadas.",
+        "long": "Você registra suas demandas com tanto cuidado que poderia gerenciar o dia de qualquer pessoa."
+      }
+    },
+    {
+      "id": 37,
+      "name": "Arquiteto da Rotina",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "task_architect",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 tarefas criadas.",
+        "long": "Você desenha sua rotina como um arquiteto desenha prédios: com intenção e estratégia."
+      }
+    },
+    {
+      "id": 38,
+      "name": "Senhor das Listas",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "task_crown",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 tarefas criadas.",
+        "long": "Suas listas são sua arma secreta. Você domina o caos do dia a dia organizando tudo."
+      }
+    },
+    {
+      "id": 39,
+      "name": "Deus da Organização",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "task_god",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 150
+      },
+      "descriptions": {
+        "short": "150 tarefas criadas.",
+        "long": "Você planeja tanto que a bagunça tem medo de chegar perto da sua rotina."
+      }
+    },
+    {
+      "id": 40,
+      "name": "Criador Supremo",
+      "type": "progression",
+      "category": "tasks_created",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "task_supreme",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 200
+      },
+      "descriptions": {
+        "short": "200 tarefas criadas.",
+        "long": "Você transformou o planejamento em um estilo de vida. Praticamente cria o próprio universo de tarefas."
+      }
+    },
+
+    {
+      "id": 41,
+      "name": "Primeira Vitória",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_done",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Você concluiu sua primeira tarefa.",
+        "long": "Não é só planejar, é agir. Sua primeira tarefa concluída marca uma vitória real."
+      }
+    },
+    {
+      "id": 42,
+      "name": "Executor Iniciante",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_runner",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 tarefas concluídas.",
+        "long": "Você está mostrando que não é só intenção. Você executa o que se propõe a fazer."
+      }
+    },
+    {
+      "id": 43,
+      "name": "Executor Aprendiz",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_checklist",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 tarefas concluídas.",
+        "long": "Você está aprendendo a fechar ciclos. Cada tarefa concluída é uma mini promessa cumprida."
+      }
+    },
+    {
+      "id": 44,
+      "name": "Executor Dedicado",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "task_focus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 tarefas concluídas.",
+        "long": "Sua lista de tarefas concluídas está crescendo. Você leva seus compromissos a sério."
+      }
+    },
+    {
+      "id": 45,
+      "name": "Executor Aplicado",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "task_focus_star",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 tarefas concluídas.",
+        "long": "Você aplica esforço de verdade. Sua capacidade de concluir o que começa está ficando poderosa."
+      }
+    },
+    {
+      "id": 46,
+      "name": "Executor Forte",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "task_muscle",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 tarefas concluídas.",
+        "long": "Você já concluiu trabalho suficiente para mudar um semestre inteiro de alguém distraído."
+      }
+    },
+    {
+      "id": 47,
+      "name": "Executor Experiente",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "task_pro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 tarefas concluídas.",
+        "long": "Executar tarefas virou rotina. Você sabe o que fazer e faz mesmo sem motivação perfeita."
+      }
+    },
+    {
+      "id": 48,
+      "name": "Executor Mestre",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "task_master",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 tarefas concluídas.",
+        "long": "Cem tarefas concluídas significam muitas micro decisões corretas. Você domina a arte de terminar."
+      }
+    },
+    {
+      "id": 49,
+      "name": "Executor Supremo",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "task_cape",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 150
+      },
+      "descriptions": {
+        "short": "150 tarefas concluídas.",
+        "long": "Sua lista de feitos é gigante. Você está se tornando referência de disciplina para você mesmo."
+      }
+    },
+    {
+      "id": 50,
+      "name": "Executor Lendário",
+      "type": "progression",
+      "category": "tasks_completed",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "task_legend",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_completed_total",
+        "operator": ">=",
+        "value": 200
+      },
+      "descriptions": {
+        "short": "200 tarefas concluídas.",
+        "long": "Você concluiu tantas tarefas que seu eu do passado sonharia em ter essa disciplina."
+      }
+    },
+
+    {
+      "id": 51,
+      "name": "Primeiro Objetivo",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_add",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Você criou sua primeira meta.",
+        "long": "Definir uma meta é apontar uma direção. Seu primeiro objetivo já te puxa para frente."
+      }
+    },
+    {
+      "id": 52,
+      "name": "Sonhador em Formação",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_star",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 metas criadas.",
+        "long": "Você já enxerga mais de um objetivo à frente e começa a desenhar seu futuro."
+      }
+    },
+    {
+      "id": 53,
+      "name": "Criador de Rumos",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_path",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 metas criadas.",
+        "long": "Você não deixa a vida te levar. Você escolhe rumos e cria caminhos para segui-los."
+      }
+    },
+    {
+      "id": 54,
+      "name": "Planejador Iniciante",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "goal_plan",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 metas criadas.",
+        "long": "Você começa a pensar no médio prazo. Suas metas estão dando estrutura para seu esforço."
+      }
+    },
+    {
+      "id": 55,
+      "name": "Planejador Dedicado",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "goal_plan_plus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 15
+      },
+      "descriptions": {
+        "short": "15 metas criadas.",
+        "long": "Você leva seus objetivos a sério e os traduz em metas concretas dentro do app."
+      }
+    },
+    {
+      "id": 56,
+      "name": "Visionário do Progresso",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "goal_vision",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 metas criadas.",
+        "long": "Você tem uma visão clara de progresso. Sua vida está repleta de objetivos bem definidos."
+      }
+    },
+    {
+      "id": 57,
+      "name": "Estrategista da Vida",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "goal_strategy",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 metas criadas.",
+        "long": "Você pensa na vida como um projeto estratégico e organiza metas para cada parte dele."
+      }
+    },
+    {
+      "id": 58,
+      "name": "Arquiteto do Futuro",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "goal_architect",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 metas criadas.",
+        "long": "Você projeta o próprio futuro com metas claras. Seu eu de amanhã agradece o esforço de hoje."
+      }
+    },
+    {
+      "id": 59,
+      "name": "Mestre dos Planos",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "goal_master",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 metas criadas.",
+        "long": "Seus planos são numerosos e bem definidos. Você domina a arte de transformar sonhos em metas."
+      }
+    },
+    {
+      "id": 60,
+      "name": "Criador Visionário",
+      "type": "progression",
+      "category": "goals_created",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "goal_legend",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 metas criadas.",
+        "long": "Você construiu um mapa detalhado de quem quer se tornar. Visionário é exatamente o que você é."
+      }
+    },
+
+    {
+      "id": 61,
+      "name": "Primeira Missão Cumprida",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_done",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Você concluiu sua primeira meta.",
+        "long": "Transformar uma meta em realidade é um momento especial. Sua primeira missão foi oficialmente cumprida."
+      }
+    },
+    {
+      "id": 62,
+      "name": "Conquistador Iniciante",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_flag",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 metas concluídas.",
+        "long": "Você já concluiu algumas metas. Cada conquista aumenta sua confiança para mirar mais alto."
+      }
+    },
+    {
+      "id": 63,
+      "name": "Conquistador Aprendiz",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_steps",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 metas concluídas.",
+        "long": "Você está aprendendo a fechar metas com consistência. Cada objetivo cumprido conta muito."
+      }
+    },
+    {
+      "id": 64,
+      "name": "Conquistador Determinado",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "goal_target",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 metas concluídas.",
+        "long": "Dez metas cumpridas mostram que você leva seu progresso a sério e não desiste fácil."
+      }
+    },
+    {
+      "id": 65,
+      "name": "Conquistador Dedicado",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "goal_medal",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 15
+      },
+      "descriptions": {
+        "short": "15 metas concluídas.",
+        "long": "Você segue insistindo até ver suas metas marcadas como concluídas. Dedicado é pouco."
+      }
+    },
+    {
+      "id": 66,
+      "name": "Conquistador Avançado",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "goal_trophy_small",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 metas concluídas.",
+        "long": "Você concluiu metas suficientes para mudar vários aspectos da sua vida de forma concreta."
+      }
+    },
+    {
+      "id": 67,
+      "name": "Conquistador Experiente",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "goal_badge",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 metas concluídas.",
+        "long": "Você já fechou metas o suficiente para saber que disciplina compensa, mesmo nos dias difíceis."
+      }
+    },
+    {
+      "id": 68,
+      "name": "Conquistador Mestre",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "goal_trophy",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 metas concluídas.",
+        "long": "Metas para você não são apenas ideias: são missões que você assume e cumpre com maestria."
+      }
+    },
+    {
+      "id": 69,
+      "name": "Conquistador Supremo",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "goal_crown",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 metas concluídas.",
+        "long": "Você virou uma máquina de cumprir metas. Seu histórico de conquistas é impressionante."
+      }
+    },
+    {
+      "id": 70,
+      "name": "Conquistador Lendário",
+      "type": "progression",
+      "category": "goals_completed",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "goal_legendary",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_completed_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 metas concluídas.",
+        "long": "Você cumpriu tantas metas que sua própria trajetória virou história de motivação."
+      }
+    },
+
+    {
+      "id": 71,
+      "name": "Primeira Respirada",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "common",
+      "points": 10,
+      "icon": "coffee",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Você fez sua primeira pausa curta.",
+        "long": "Focar é importante, mas respirar também. Sua primeira pausa mostra que você se cuida enquanto produz."
+      }
+    },
+    {
+      "id": 72,
+      "name": "Pausa Estratégica",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "common",
+      "points": 10,
+      "icon": "coffee_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 pausas curtas realizadas.",
+        "long": "Você entende que descanso estratégico não é perda de tempo, é parte do processo de aprendizado."
+      }
+    },
+    {
+      "id": 73,
+      "name": "Gestor do Ritmo",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "common",
+      "points": 10,
+      "icon": "metronome",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 pausas curtas realizadas.",
+        "long": "Você já entendeu que ritmo importa mais que intensidade isolada. Pausas certas, na hora certa."
+      }
+    },
+    {
+      "id": 74,
+      "name": "Equilibrado",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "balance",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 pausas curtas realizadas.",
+        "long": "Você sabe equilibrar foco e descanso, evitando tanto o excesso quanto o abandono."
+      }
+    },
+    {
+      "id": 75,
+      "name": "Zen da Produtividade",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "lotus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 pausas curtas realizadas.",
+        "long": "Seu jeito de estudar tem um quê de equilíbrio zen: trabalha, pausa, respira, repete."
+      }
+    },
+    {
+      "id": 76,
+      "name": "Senhor do Intervalo",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "hourglass_half",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 pausas curtas realizadas.",
+        "long": "Você domina a arte de encaixar pequenos descansos sem perder o ritmo de estudo."
+      }
+    },
+    {
+      "id": 77,
+      "name": "Mestre do Respiro",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "breath",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 pausas curtas realizadas.",
+        "long": "Seus estudos respiram junto com você. Você sabe quando parar por alguns minutos e voltar melhor."
+      }
+    },
+    {
+      "id": 78,
+      "name": "Guardião das Pausas",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "shield_break",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 pausas curtas realizadas.",
+        "long": "Você protege sua saúde mental incorporando pausas ao seu sistema de produtividade."
+      }
+    },
+    {
+      "id": 79,
+      "name": "Arquiteto do Descanso",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "bed_clock",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 pausas curtas realizadas.",
+        "long": "Você planeja descanso como planeja estudo. Seu sistema é sustentável e inteligente."
+      }
+    },
+    {
+      "id": 80,
+      "name": "Monge do Intervalo",
+      "type": "progression",
+      "category": "short_breaks",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "monk_break",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_total",
+        "operator": ">=",
+        "value": 150
+      },
+      "descriptions": {
+        "short": "150 pausas curtas realizadas.",
+        "long": "Você domina intervalos curtos como um monge domina respirações. Sua produtividade agradece."
+      }
+    },
+
+    {
+      "id": 81,
+      "name": "Primeiro Relaxamento",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "common",
+      "points": 10,
+      "icon": "leaf",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Você fez sua primeira pausa longa.",
+        "long": "Mesmo quem quer resultados rápidos precisa de momentos de recuperação profunda. Boa escolha."
+      }
+    },
+    {
+      "id": 82,
+      "name": "Calmaria Iniciante",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "common",
+      "points": 10,
+      "icon": "leaf_small",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 pausas longas realizadas.",
+        "long": "Você está começando a respeitar o tempo de descanso do seu corpo e da sua mente."
+      }
+    },
+    {
+      "id": 83,
+      "name": "Calmaria Crescente",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "common",
+      "points": 10,
+      "icon": "leaf_up",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 pausas longas realizadas.",
+        "long": "Suas pausas longas estão se tornando parte natural do seu sistema de estudo."
+      }
+    },
+    {
+      "id": 84,
+      "name": "Guardião do Equilíbrio",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "yin_yang",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 pausas longas realizadas.",
+        "long": "Você protege o equilíbrio entre esforço e recuperação. Esse é o segredo de quem joga no longo prazo."
+      }
+    },
+    {
+      "id": 85,
+      "name": "Praticante da Serenidade",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "meditation",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 15
+      },
+      "descriptions": {
+        "short": "15 pausas longas realizadas.",
+        "long": "Sua rotina de estudo também inclui momentos de serenidade. Você está se cuidando no processo."
+      }
+    },
+    {
+      "id": 86,
+      "name": "Adeptos do Relaxamento",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "sofa",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 pausas longas realizadas.",
+        "long": "Você trata descanso como parte do treino, não como fuga. Isso é maturidade produtiva."
+      }
+    },
+    {
+      "id": 87,
+      "name": "Mestre da Recuperação",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "battery_charge",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 pausas longas realizadas.",
+        "long": "Você sabe se recarregar de verdade. Cada pausa longa aumenta a qualidade do seu foco depois."
+      }
+    },
+    {
+      "id": 88,
+      "name": "Sábio da Tranquilidade",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "owl",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 pausas longas realizadas.",
+        "long": "Você trata a tranquilidade como uma ferramenta estratégica. Descanso para você é sabedoria aplicada."
+      }
+    },
+    {
+      "id": 89,
+      "name": "Monge da Paz Profunda",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "monk",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 pausas longas realizadas.",
+        "long": "Você já experimentou muitas vezes o poder da paz profunda entre blocos de estudo intensos."
+      }
+    },
+    {
+      "id": 90,
+      "name": "Lenda da Quietude",
+      "type": "progression",
+      "category": "long_breaks",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "legend_silence",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "long_breaks_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 pausas longas realizadas.",
+        "long": "Você transformou o silêncio e o descanso em aliados poderosos do seu aprendizado."
+      }
+    },
+
+    {
+      "id": 91,
+      "name": "Primeiros Minutos de Paz",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "common",
+      "points": 10,
+      "icon": "moon",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "1 hora total de descanso.",
+        "long": "Você reservou uma hora inteira para recuperar energia. Isso também é produtividade inteligente."
+      }
+    },
+    {
+      "id": 92,
+      "name": "Descanso Consciente",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "common",
+      "points": 10,
+      "icon": "moon_cloud",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 horas totais de descanso.",
+        "long": "Você está aprendendo a descansar sem culpa, entendendo que isso faz parte da evolução."
+      }
+    },
+    {
+      "id": 93,
+      "name": "Ritmo Saudável",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "common",
+      "points": 10,
+      "icon": "heart_pulse",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "5 horas totais de descanso.",
+        "long": "Você ajusta esforço e recuperação em um ritmo que seu corpo e mente aguentam bem."
+      }
+    },
+    {
+      "id": 94,
+      "name": "Corpo e Mente Leves",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "feather",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "10 horas totais de descanso.",
+        "long": "Você já acumulou bastante tempo de descanso. Seu estudo tende a fluir melhor por causa disso."
+      }
+    },
+    {
+      "id": 95,
+      "name": "Equilíbrio Ativo",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "scale",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 15
+      },
+      "descriptions": {
+        "short": "15 horas totais de descanso.",
+        "long": "Você equilibra o esforço com pausas e descanso. Seu sistema de produtividade está cada vez mais saudável."
+      }
+    },
+    {
+      "id": 96,
+      "name": "Gestor do Bem-Estar",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "smile_shield",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "20 horas totais de descanso.",
+        "long": "Você administra bem-estar como administra tarefas: com intenção e responsabilidade."
+      }
+    },
+    {
+      "id": 97,
+      "name": "Guardião do Relaxamento",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "shield_moon",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "30 horas totais de descanso.",
+        "long": "Você protege tempo de descanso como algo sagrado. Isso sustenta seu desempenho no longo prazo."
+      }
+    },
+    {
+      "id": 98,
+      "name": "Sábio do Repouso",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "wise_moon",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 40
+      },
+      "descriptions": {
+        "short": "40 horas totais de descanso.",
+        "long": "Você entendeu que descansar bem não é luxo, é parte da estratégia para aprender melhor."
+      }
+    },
+    {
+      "id": 99,
+      "name": "Monge do Descanso",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "monk_sleep",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "50 horas totais de descanso.",
+        "long": "Você já praticou o descanso muitas vezes. Sua relação com pausa é quase espiritual."
+      }
+    },
+    {
+      "id": 100,
+      "name": "Lenda do Bem-Estar",
+      "type": "progression",
+      "category": "rest_hours",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "legend_health",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_total",
+        "operator": ">=",
+        "value": 75
+      },
+      "descriptions": {
+        "short": "75 horas totais de descanso.",
+        "long": "Você levou o autocuidado a um nível lendário. Produtividade com saúde é o seu padrão."
+      }
+    },
+
+    {
+      "id": 101,
+      "name": "Maratonista do Foco",
+      "type": "challenge",
+      "category": "pomodoro_special",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "run_pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "streak_in_session",
+        "metric": "pomodoros_consecutive",
+        "operator": ">=",
+        "value": 4
+      },
+      "descriptions": {
+        "short": "4 pomodoros seguidos sem quebrar a sequência.",
+        "long": "Você completou uma pequena maratona de foco sem interrupções extras. Esse é o poder da concentração contínua."
+      }
+    },
+    {
+      "id": 102,
+      "name": "IronPomodoro",
+      "type": "challenge",
+      "category": "pomodoro_special",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "iron_pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_in_day",
+        "operator": ">=",
+        "value": 8
+      },
+      "descriptions": {
+        "short": "8 pomodoros em um único dia.",
+        "long": "Você fez um dia brutal de foco. Um verdadeiro treino intensivo de produtividade."
+      }
+    },
+    {
+      "id": 103,
+      "name": "Fúria do Pomodoro",
+      "type": "challenge",
+      "category": "pomodoro_special",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "flame_pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_in_day",
+        "operator": ">=",
+        "value": 12
+      },
+      "descriptions": {
+        "short": "12 pomodoros em um único dia.",
+        "long": "Você entrou em modo furioso de estudo. Um dia inteiro praticamente dedicado ao foco intenso."
+      }
+    },
+    {
+      "id": 104,
+      "name": "Modo Ultra Instinto",
+      "type": "challenge",
+      "category": "pomodoro_special",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "ultra_instinct",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_in_special_day",
+        "operator": ">=",
+        "value": 20,
+        "extra": {
+          "special_day_type": "weekend_or_custom"
+        }
+      },
+      "descriptions": {
+        "short": "20 pomodoros em um dia especial.",
+        "long": "Você dedicou um dia inteiro quase só a estudar. Seu foco atingiu o modo Ultra Instinto."
+      }
+    },
+    {
+      "id": 105,
+      "name": "Foco de Ouro",
+      "type": "challenge",
+      "category": "pomodoro_special",
+      "rarity": "legendary",
+      "points": 120,
+      "icon": "gold_pomodoro",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_without_cancel",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "100 pomodoros sem cancelar nenhum.",
+        "long": "Você respeitou cada ciclo até o fim. Foco de ouro é pouco para descrever essa disciplina."
+      }
+    },
+    {
+      "id": 106,
+      "name": "Foco Sem Fronteiras",
+      "type": "behavior",
+      "category": "pomodoro_special",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "map_pin",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "distinct_locations_used",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "Usar o timer em 3 lugares diferentes.",
+        "long": "Você prova que consegue estudar em qualquer lugar. Seu foco não depende tanto do ambiente."
+      }
+    },
+    {
+      "id": 107,
+      "name": "Aquecimento",
+      "type": "behavior",
+      "category": "pomodoro_special",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "sunrise",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_before_time",
+        "operator": ">=",
+        "value": 10,
+        "extra": {
+          "time_limit": "10:00"
+        }
+      },
+      "descriptions": {
+        "short": "Iniciar 10 pomodoros antes das 10h.",
+        "long": "Você usa as manhãs como trampolim de produtividade. Começar cedo faz diferença."
+      }
+    },
+    {
+      "id": 108,
+      "name": "Corujão do Estudo",
+      "type": "behavior",
+      "category": "pomodoro_special",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "night_owl",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_after_time",
+        "operator": ">=",
+        "value": 1,
+        "extra": {
+          "time_limit": "00:00"
+        }
+      },
+      "descriptions": {
+        "short": "Completar pomodoros depois da meia-noite.",
+        "long": "Você já virou um corujão do estudo. Só não esquece de dormir também!"
+      }
+    },
+
+    {
+      "id": 109,
+      "name": "Ritmo Mantido",
+      "type": "streak",
+      "category": "habit_rhythm",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "calendar_rhythm",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "daily_min_pomodoros",
+        "metric": "days_with_min_pomodoros",
+        "operator": ">=",
+        "value": 14,
+        "extra": {
+          "min_pomodoros_per_day": 1
+        }
+      },
+      "descriptions": {
+        "short": "1 pomodoro por dia durante 14 dias.",
+        "long": "Você manteve o ritmo mínimo por duas semanas inteiras. Isso é consistência aplicada."
+      }
+    },
+    {
+      "id": 110,
+      "name": "Inquebrável",
+      "type": "streak",
+      "category": "habit_rhythm",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "chain",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "study_sequence",
+        "metric": "study_streak_days",
+        "operator": ">=",
+        "value": 30
+      },
+      "descriptions": {
+        "short": "Sequência de 30 dias mantida.",
+        "long": "Mesmo em dias difíceis, você apareceu para manter sua corrente de estudos viva."
+      }
+    },
+    {
+      "id": 111,
+      "name": "Ressurgindo das Cinzas",
+      "type": "behavior",
+      "category": "habit_rhythm",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "phoenix",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "streak_reset",
+        "metric": "new_streak_after_break",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Quebrar a sequência e iniciar uma nova.",
+        "long": "Você não desistiu depois de falhar. Levantar depois da queda é o que realmente importa."
+      }
+    },
+    {
+      "id": 112,
+      "name": "Semana Perfeita",
+      "type": "challenge",
+      "category": "habit_rhythm",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "week_star",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "weekly_goals",
+        "metric": "weekly_goals_completed",
+        "operator": "=",
+        "value": "weekly_goals_total"
+      },
+      "descriptions": {
+        "short": "Completar todas as metas semanais.",
+        "long": "Você fechou a semana com 100% das metas cumpridas. Uma verdadeira semana perfeita."
+      }
+    },
+    {
+      "id": 113,
+      "name": "Calendário Arco-Íris",
+      "type": "challenge",
+      "category": "habit_rhythm",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "rainbow_calendar",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "week_pattern",
+        "metric": "days_with_study_in_week",
+        "operator": ">=",
+        "value": 7
+      },
+      "descriptions": {
+        "short": "Estudar em cada dia da semana.",
+        "long": "Você tocou o app e estudou em todos os dias da semana. Agenda colorida de foco."
+      }
+    },
+    {
+      "id": 114,
+      "name": "Mestre do Domingo",
+      "type": "behavior",
+      "category": "habit_rhythm",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "sunday_crown",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "goals_on_day",
+        "metric": "goals_completed_on_sunday",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Concluir todas as metas de um domingo.",
+        "long": "Você transformou o domingo em dia de cuidado com seus objetivos, e não só de adiamento."
+      }
+    },
+
+    {
+      "id": 115,
+      "name": "Engenheiro de Metas",
+      "type": "progression",
+      "category": "advanced_goals",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "gear_goal",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 100
+      },
+      "descriptions": {
+        "short": "Criar 100 metas no total.",
+        "long": "Você constrói metas como um engenheiro constrói projetos complexos. Tudo bem planejado."
+      }
+    },
+    {
+      "id": 116,
+      "name": "Arquitecto da Vida",
+      "type": "behavior",
+      "category": "advanced_goals",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "life_architect",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "custom_monthly_goals",
+        "metric": "monthly_goals_custom_created",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Criar metas mensais personalizadas.",
+        "long": "Você organiza sua vida em metas mensais. Um verdadeiro arquiteto da própria trajetória."
+      }
+    },
+    {
+      "id": 117,
+      "name": "Executor Supremo",
+      "type": "challenge",
+      "category": "advanced_goals",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "lightning_goal",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "goals_before_deadline",
+        "metric": "goals_completed_before_deadline",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "Concluir 10 metas antes do prazo.",
+        "long": "Você não só cumpre metas, como adianta entregas. Seu eu futuro agradece a folga."
+      }
+    },
+    {
+      "id": 118,
+      "name": "Metas Ninja",
+      "type": "behavior",
+      "category": "advanced_goals",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "ninja",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "same_day_goal",
+        "metric": "goals_created_and_completed_same_day",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Concluir uma meta no mesmo dia em que foi criada.",
+        "long": "Você age tão rápido que a meta nem teve tempo de envelhecer. Estilo ninja."
+      }
+    },
+
+    {
+      "id": 119,
+      "name": "Planejamento Sábio",
+      "type": "behavior",
+      "category": "strategy_management",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "calendar_plan",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "weekly_tasks_created",
+        "metric": "week_tasks_planned_in_one_day",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Criar tarefas para a semana inteira em um dia.",
+        "long": "Você sentou, planejou a semana e saiu com um mapa claro do que precisa ser feito."
+      }
+    },
+    {
+      "id": 120,
+      "name": "Lista Zero",
+      "type": "challenge",
+      "category": "strategy_management",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "inbox_zero",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "daily_tasks_clear",
+        "metric": "pending_tasks_end_of_day",
+        "operator": "=",
+        "value": 0
+      },
+      "descriptions": {
+        "short": "Terminar o dia com todas as tarefas concluídas.",
+        "long": "Você encerrou o dia sem pendências na lista. Sensação de dever cumprido desbloqueada."
+      }
+    },
+    {
+      "id": 121,
+      "name": "Bolso Arrumado",
+      "type": "challenge",
+      "category": "strategy_management",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "flash_task",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "quick_tasks_completed",
+        "metric": "quick_tasks_completed_total",
+        "operator": ">=",
+        "value": 20
+      },
+      "descriptions": {
+        "short": "Concluir 20 tarefas rápidas.",
+        "long": "Você limpou as pendências pequenas que lotavam seu dia. Agora tudo flui melhor."
+      }
+    },
+    {
+      "id": 122,
+      "name": "Enfrentando Gigantes",
+      "type": "challenge",
+      "category": "strategy_management",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "mountain_task",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "long_task_completed",
+        "metric": "tasks_with_estimated_duration_over_2h_completed",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Concluir uma tarefa com duração estimada maior que 2h.",
+        "long": "Você encarou uma tarefa grande de frente e foi até o fim. Parabéns por enfrentar o gigante."
+      }
+    },
+    {
+      "id": 123,
+      "name": "Planejador Semanal Pro",
+      "type": "streak",
+      "category": "strategy_management",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "week_review",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "weekly_review_streak",
+        "metric": "weeks_reviewed_consecutively",
+        "operator": ">=",
+        "value": 4
+      },
+      "descriptions": {
+        "short": "Revisar o planejamento por 4 semanas seguidas.",
+        "long": "Você está revisando sua semana de forma consistente. Isso é coisa de profissional da própria vida."
+      }
+    },
+
+    {
+      "id": 124,
+      "name": "Respira, Só Respira",
+      "type": "challenge",
+      "category": "pause_wellbeing",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "breath_circle",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "short_breaks_in_day",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "Fazer 10 pausas curtas em um dia.",
+        "long": "Você espalhou pausas ao longo do dia para evitar o esgotamento. Boa estratégia de autocuidado."
+      }
+    },
+    {
+      "id": 125,
+      "name": "Zenmaster",
+      "type": "challenge",
+      "category": "pause_wellbeing",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "zenmaster",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "long_breaks_chain",
+        "metric": "long_breaks_consecutive",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "Realizar 3 pausas longas seguidas.",
+        "long": "Você decidiu realmente desacelerar por um tempo. Esse nível de calma é poderoso."
+      }
+    },
+    {
+      "id": 126,
+      "name": "Não Somos Máquinas",
+      "type": "challenge",
+      "category": "pause_wellbeing",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "robot_off",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "rest_time_hours_in_month",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "Atingir 5 horas de descanso em um mês.",
+        "long": "Você lembrou que não é uma máquina e reservou tempo real para descansar."
+      }
+    },
+    {
+      "id": 127,
+      "name": "Mestre do Balanceamento",
+      "type": "challenge",
+      "category": "pause_wellbeing",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "scale_focus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "ratio_focus_breaks",
+        "metric": "focus_break_ratio_day",
+        "operator": "=",
+        "value": "4:1"
+      },
+      "descriptions": {
+        "short": "Manter proporção 4:1 de pomodoros e pausas em um dia.",
+        "long": "Você encontrou um equilíbrio matemático entre estudo e pausa. Isso é maestria de ritmo."
+      }
+    },
+
+    {
+      "id": 128,
+      "name": "O Curioso",
+      "type": "secret",
+      "category": "secret",
+      "rarity": "common",
+      "points": 10,
+      "icon": "question_mark",
+      "event": null,
+      "is_hidden": true,
+      "conditions": {
+        "type": "open_achievements_tab",
+        "metric": "achievements_tab_opened",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Abrir a aba de conquistas pela primeira vez.",
+        "long": "Você quis ver o que havia por trás das conquistas. A curiosidade sempre rende recompensas."
+      }
+    },
+    {
+      "id": 129,
+      "name": "O Perfeccionista",
+      "type": "secret",
+      "category": "secret",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "pencil_loop",
+      "event": null,
+      "is_hidden": true,
+      "conditions": {
+        "type": "task_edits_in_row",
+        "metric": "edits_on_same_task_consecutive",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "Editar uma tarefa 3 vezes seguidas.",
+        "long": "Você ajustou tanto uma tarefa que o app percebeu. O perfeccionismo bateu por aqui."
+      }
+    },
+    {
+      "id": 130,
+      "name": "O Hacker do Tempo",
+      "type": "secret",
+      "category": "secret",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "glitch_clock",
+      "event": null,
+      "is_hidden": true,
+      "conditions": {
+        "type": "pause_instant_pomodoro",
+        "metric": "pomodoro_paused_immediately",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Pausar um pomodoro no mesmo segundo em que começou.",
+        "long": "Você praticamente hackeou o tempo. Ou só apertou o botão rápido demais."
+      }
+    },
+    {
+      "id": 131,
+      "name": "Clique Misterioso",
+      "type": "secret",
+      "category": "secret",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "finger_tap",
+      "event": null,
+      "is_hidden": true,
+      "conditions": {
+        "metric": "start_button_taps_total",
+        "operator": ">=",
+        "value": 50
+      },
+      "descriptions": {
+        "short": "Tocar 50 vezes no botão de iniciar.",
+        "long": "Você clicou tanto no botão de iniciar que o app ficou curioso sobre o que você está fazendo."
+      }
+    },
+    {
+      "id": 132,
+      "name": "O Minimalista",
+      "type": "secret",
+      "category": "secret",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "minimal_circle",
+      "event": null,
+      "is_hidden": true,
+      "conditions": {
+        "type": "single_important_task_day",
+        "metric": "day_with_one_important_task_completed",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Completar o dia com apenas 1 tarefa importante.",
+        "long": "Você decidiu fazer menos, mas fazer o que realmente importa. Esse é o minimalismo na prática."
+      }
+    },
+    {
+      "id": 133,
+      "name": "A Lenda do Pomodoro",
+      "type": "secret",
+      "category": "secret",
+      "rarity": "legendary",
+      "points": 150,
+      "icon": "legend_pomodoro",
+      "event": null,
+      "is_hidden": true,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 500
+      },
+      "descriptions": {
+        "short": "Completar 500 pomodoros no total.",
+        "long": "Você alcançou um nível absurdo de foco acumulado. Uma verdadeira lenda do pomodoro."
+      }
+    },
+
+    {
+      "id": 134,
+      "name": "Profundidade 1",
+      "type": "challenge",
+      "category": "deep_work",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "deep_focus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "distraction_free_block",
+        "metric": "focus_block_minutes_no_phone",
+        "operator": ">=",
+        "value": 120
+      },
+      "descriptions": {
+        "short": "2 horas de foco contínuo sem abrir o celular.",
+        "long": "Você mergulhou fundo no estudo e ignorou o celular por um longo tempo. Trabalho profundo de verdade."
+      }
+    },
+    {
+      "id": 135,
+      "name": "Profundidade 2",
+      "type": "challenge",
+      "category": "deep_work",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "deep_focus_plus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "pomodoro_chain",
+        "metric": "distraction_free_pomodoros_in_row",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "3 ciclos de pomodoro sem distrações.",
+        "long": "Você manteve três blocos seguidos totalmente focado. Seu cérebro agradece esse modo turbo."
+      }
+    },
+    {
+      "id": 136,
+      "name": "Fluxo de Estudo",
+      "type": "challenge",
+      "category": "deep_work",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "flow",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_single_block_minutes",
+        "operator": ">=",
+        "value": 90
+      },
+      "descriptions": {
+        "short": "Trabalhar 90 minutos sem interrupção.",
+        "long": "Você entrou em fluxo de estudo e ficou ali por muito tempo. Esse estado é precioso."
+      }
+    },
+
+    {
+      "id": 137,
+      "name": "Primeira Limpeza",
+      "type": "behavior",
+      "category": "organization",
+      "rarity": "common",
+      "points": 10,
+      "icon": "broom",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "archive_action",
+        "metric": "tasks_archived_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Arquivar tarefas concluídas pela primeira vez.",
+        "long": "Você começou a limpar o terreno, deixando visível só o que ainda importa resolver."
+      }
+    },
+    {
+      "id": 138,
+      "name": "Caixa de Entrada Zero",
+      "type": "challenge",
+      "category": "organization",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "inbox_clean",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "inbox_tasks_pending",
+        "operator": "=",
+        "value": 0
+      },
+      "descriptions": {
+        "short": "Deixar 0 tarefas pendentes no inbox.",
+        "long": "Sua caixa de entrada está completamente limpa. Só isso já traz uma paz enorme."
+      }
+    },
+    {
+      "id": 139,
+      "name": "Curadoria de Tarefas",
+      "type": "streak",
+      "category": "organization",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "list_sort",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "reorganize_streak",
+        "metric": "days_reorganizing_tasks_in_row",
+        "operator": ">=",
+        "value": 3
+      },
+      "descriptions": {
+        "short": "Reorganizar tarefas 3 dias seguidos.",
+        "long": "Você revisa e ajusta sua lista constantemente. Esse cuidado garante clareza contínua."
+      }
+    },
+    {
+      "id": 140,
+      "name": "Estratégia Ninja",
+      "type": "behavior",
+      "category": "organization",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "priority_ninja",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "priority_dynamic_use",
+        "metric": "dynamic_priority_actions_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Reorganizar tarefas com prioridade dinâmica.",
+        "long": "Você ajusta prioridades em tempo real como um ninja ajusta sua rota em combate."
+      }
+    },
+
+    {
+      "id": 141,
+      "name": "Sábio do Tempo",
+      "type": "progression",
+      "category": "long_term",
+      "rarity": "legendary",
+      "points": 150,
+      "icon": "hourglass_infinite",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "focus_time_hours_total",
+        "operator": ">=",
+        "value": 200
+      },
+      "descriptions": {
+        "short": "Acumular 200 horas de estudo.",
+        "long": "Você investiu centenas de horas em aprendizado. Seu futuro está sendo construído tijolo por tijolo."
+      }
+    },
+    {
+      "id": 142,
+      "name": "Veterano do Foco",
+      "type": "progression",
+      "category": "long_term",
+      "rarity": "legendary",
+      "points": 150,
+      "icon": "veteran_star",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 1000
+      },
+      "descriptions": {
+        "short": "Completar 1.000 pomodoros.",
+        "long": "Seu nível de experiência em foco é coisa de veterano. Você treinou concentração como poucos."
+      }
+    },
+    {
+      "id": 143,
+      "name": "Guardião da Rotina",
+      "type": "progression",
+      "category": "long_term",
+      "rarity": "legendary",
+      "points": 150,
+      "icon": "calendar_guardian",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "active_days_total",
+        "operator": ">=",
+        "value": 365
+      },
+      "descriptions": {
+        "short": "Completar 365 dias com ações no app.",
+        "long": "Um ano inteiro usando o app para cuidar dos seus estudos. Você é o guardião da própria rotina."
+      }
+    },
+    {
+      "id": 144,
+      "name": "Ciclo Magistral",
+      "type": "progression",
+      "category": "long_term",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "weeks_52",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "weeks_active_total",
+        "operator": ">=",
+        "value": 52
+      },
+      "descriptions": {
+        "short": "Completar 52 semanas usando o app.",
+        "long": "Você alinhou seus estudos a um ciclo anual completo. Isso é consistência em outro nível."
+      }
+    },
+
+    {
+      "id": 145,
+      "name": "Estudos de Ano Novo",
+      "type": "event",
+      "category": "event_special",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "fireworks",
+      "event": "new_year",
+      "is_hidden": false,
+      "conditions": {
+        "type": "pomodoro_on_date",
+        "metric": "pomodoros_completed_on_date",
+        "operator": ">=",
+        "value": 1,
+        "extra": {
+          "date": "01-01"
+        }
+      },
+      "descriptions": {
+        "short": "Fazer um pomodoro no dia 1º de janeiro.",
+        "long": "Você começou o ano estudando. Um recado claro para o seu futuro."
+      }
+    },
+    {
+      "id": 146,
+      "name": "Maratona de Férias",
+      "type": "event",
+      "category": "event_special",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "beach_book",
+      "event": "vacation_focus",
+      "is_hidden": false,
+      "conditions": {
+        "type": "vacation_month_pomodoros",
+        "metric": "pomodoros_completed_in_vacation_month",
+        "operator": ">=",
+        "value": 20,
+        "extra": {
+          "months": ["01", "07"]
+        }
+      },
+      "descriptions": {
+        "short": "Completar 20 pomodoros em janeiro ou julho.",
+        "long": "Você estudou firme até nas férias. Isso é foco acima da média."
+      }
+    },
+    {
+      "id": 147,
+      "name": "Back to School",
+      "type": "event",
+      "category": "event_special",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "backpack",
+      "event": "back_to_school",
+      "is_hidden": false,
+      "conditions": {
+        "type": "first_day_semester_study",
+        "metric": "pomodoros_completed_on_semester_start",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Estudar no primeiro dia do semestre.",
+        "long": "Você começou o semestre já no modo foco, sem esperar a pressão bater."
+      }
+    },
+    {
+      "id": 148,
+      "name": "Semana das Provas",
+      "type": "event",
+      "category": "event_special",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "exam_week",
+      "event": "exam_week",
+      "is_hidden": false,
+      "conditions": {
+        "type": "exam_week_pomodoros",
+        "metric": "pomodoros_completed_in_exam_week",
+        "operator": ">=",
+        "value": 10
+      },
+      "descriptions": {
+        "short": "Completar 10 pomodoros em uma semana marcada como de provas.",
+        "long": "Você encarou a semana de provas com um plano sólido de estudo focado."
+      }
+    },
+    {
+      "id": 149,
+      "name": "Black Friday do Foco",
+      "type": "event",
+      "category": "event_special",
+      "rarity": "epic",
+      "points": 80,
+      "icon": "black_friday",
+      "event": "black_friday",
+      "is_hidden": false,
+      "conditions": {
+        "type": "best_streak_in_november",
+        "metric": "longest_streak_in_month",
+        "operator": ">=",
+        "value": 1,
+        "extra": {
+          "month": "11"
+        }
+      },
+      "descriptions": {
+        "short": "Maior sequência de estudos registrada em novembro.",
+        "long": "Enquanto todo mundo caçava promoções, você caçou progresso nos estudos."
+      }
+    },
+    {
+      "id": 150,
+      "name": "Natal Nerd",
+      "type": "event",
+      "category": "event_special",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "christmas_hat_book",
+      "event": "christmas",
+      "is_hidden": false,
+      "conditions": {
+        "type": "study_on_christmas",
+        "metric": "pomodoros_completed_on_date",
+        "operator": ">=",
+        "value": 1,
+        "extra": {
+          "dates": ["24-12", "25-12"]
+        }
+      },
+      "descriptions": {
+        "short": "Fazer pelo menos um pomodoro no dia 24 ou 25.",
+        "long": "Você achou um tempinho para estudar até no Natal. Respeito."
+      }
+    },
+
+    {
+      "id": 151,
+      "name": "Compartilhador",
+      "type": "social",
+      "category": "social",
+      "rarity": "common",
+      "points": 10,
+      "icon": "share",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "share_actions_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Compartilhar o progresso pela primeira vez.",
+        "long": "Você mostrou seu progresso para o mundo (ou para alguém). Dividir a jornada também motiva."
+      }
+    },
+    {
+      "id": 152,
+      "name": "Influenciador do Foco",
+      "type": "social",
+      "category": "social",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "megaphone",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "share_actions_total",
+        "operator": ">=",
+        "value": 5
+      },
+      "descriptions": {
+        "short": "Fazer 5 compartilhamentos de progresso.",
+        "long": "Você compartilhou seu foco várias vezes. Quem sabe já não inspirou alguém sem perceber?"
+      }
+    },
+    {
+      "id": 153,
+      "name": "Dupla do Estudo",
+      "type": "social",
+      "category": "social",
+      "rarity": "rare",
+      "points": 50,
+      "icon": "two_users",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "study_with_friend",
+        "metric": "sessions_with_friend",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Estudar ao mesmo tempo que um amigo.",
+        "long": "Você se conectou com alguém para estudar junto. Apoio mútuo turbina a motivação."
+      }
+    },
+
+    {
+      "id": 154,
+      "name": "Test Drive",
+      "type": "experimental",
+      "category": "experimental",
+      "rarity": "common",
+      "points": 10,
+      "icon": "test_tube",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "mode_change",
+        "metric": "different_pomodoro_modes_tried",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Testar um modo diferente de pomodoro.",
+        "long": "Você experimentou outro formato de foco. Ajustar a ferramenta ao seu estilo é parte do jogo."
+      }
+    },
+    {
+      "id": 155,
+      "name": "Personal Trainer",
+      "type": "experimental",
+      "category": "experimental",
+      "rarity": "uncommon",
+      "points": 25,
+      "icon": "slider_settings",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "custom_goal",
+        "metric": "custom_goals_created",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Personalizar uma meta pela primeira vez.",
+        "long": "Você ajustou o app ao seu jeito de estudar. Agora ele parece ainda mais seu."
+      }
+    },
+    {
+      "id": 156,
+      "name": "Novo Hábito",
+      "type": "experimental",
+      "category": "experimental",
+      "rarity": "common",
+      "points": 10,
+      "icon": "bell",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "type": "notifications_enabled",
+        "metric": "notifications_turned_on",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Ativar notificações ou lembretes.",
+        "long": "Você deixou o app te ajudar a lembrar de estudar. Um aliado a mais para manter o hábito."
+      }
+    },
+
+    {
+      "id": 157,
+      "name": "Bem-vindo ao Foco",
+      "type": "onboarding",
+      "category": "onboarding",
+      "rarity": "common",
+      "points": 10,
+      "icon": "door_focus",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "pomodoros_completed_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Completar o primeiro pomodoro.",
+        "long": "Você deu o passo mais importante: começou. Bem-vindo à sua nova fase de foco."
+      }
+    },
+    {
+      "id": 158,
+      "name": "Primeira Organização",
+      "type": "onboarding",
+      "category": "onboarding",
+      "rarity": "common",
+      "points": 10,
+      "icon": "goal_onboarding",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "goals_created_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Criar a primeira meta.",
+        "long": "Você começou a dar forma ao que quer conquistar. Ótimo passo para organizar seus estudos."
+      }
+    },
+    {
+      "id": 159,
+      "name": "Primeiro Planejamento",
+      "type": "onboarding",
+      "category": "onboarding",
+      "rarity": "common",
+      "points": 10,
+      "icon": "task_onboarding",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "tasks_created_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Criar a primeira tarefa.",
+        "long": "Você transformou uma intenção em uma ação concreta. Planejamento é o começo da execução."
+      }
+    },
+    {
+      "id": 160,
+      "name": "Primeiro Descanso",
+      "type": "onboarding",
+      "category": "onboarding",
+      "rarity": "common",
+      "points": 10,
+      "icon": "pause_onboarding",
+      "event": null,
+      "is_hidden": false,
+      "conditions": {
+        "metric": "any_break_total",
+        "operator": ">=",
+        "value": 1
+      },
+      "descriptions": {
+        "short": "Fazer a primeira pausa.",
+        "long": "Você entendeu desde cedo que foco sem descanso não se sustenta. Excelente começo."
+      }
+    }
+  ]
+}
